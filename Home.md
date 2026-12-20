@@ -10,6 +10,14 @@
 
 **tach** is a pure-Rust terminal system monitor with braille wave graphs, mirrored I/O horizons, and animated glow bars — combining `btop`-class system depth with borderless chrome and live telemetry powered by [`retch-sysinfo`](https://github.com/l1a/retch-sysinfo).
 
+## Demo
+
+https://github.com/user-attachments/assets/1eedf2dd-28bf-45a8-a03b-b0014a4a8ca3
+
+<p align="center">
+  <img alt="tach Overview (tokyo-night theme)" src="https://raw.githubusercontent.com/l1a/tach/main/assets/brand/tach-overview.png" width="880" />
+</p>
+
 ## Vibe coded
 
 This project is vibe coded — written by AI (Claude and Gemini) with a human directing at a high level. The code compiles, the tests pass, and the tool runs daily across Linux, macOS, and Windows, though it has not been formally reviewed by a seasoned systems engineer.

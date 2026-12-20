@@ -2,6 +2,8 @@
 
 `tach` organizes live telemetry into six tabs (`1`–`6`), with a context- and tab-aware help overlay (`?` or `h`) and a status bar that always displays only the bindings active in the current tab or modal.
 
+https://github.com/user-attachments/assets/1eedf2dd-28bf-45a8-a03b-b0014a4a8ca3
+
 ---
 
 ## Global Controls
@@ -25,6 +27,10 @@
 ## Tab 1 — Overview (`1`)
 
 A unified snapshot designed for at-a-glance health checks:
+
+<p align="center">
+  <img alt="tach Overview (tokyo-night theme)" src="https://raw.githubusercontent.com/l1a/tach/main/assets/brand/tach-overview.png" width="880" />
+</p>
 
 - **CPU**: filled braille utilization wave with embedded time horizon (`2 min`, `1 min`, `30s`), optional right-aligned Linux PSI readout, and a P/E-aware per-core grid (the P/E badge legend is hidden on homogeneous CPUs).
 - **Memory**: separated segmented memory bar (active, cached, buffers, slab, ZRAM/Swap) with compact `■` swatch legend, ZRAM badge, and optional Linux Memory PSI readout.
